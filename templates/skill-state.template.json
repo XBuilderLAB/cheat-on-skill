@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "created_at": "<填写 init 当天日期 YYYY-MM-DD>",
+  "created_at_full": "<init 当天具体时间, 跟系统时区, 例: 2026-06-26 22:06 CST +0800>",
+  "timezone_id": "<系统 IANA 时区 ID, 如 Asia/Shanghai>",
+  "timezone_label": "<对应本地时区名, 如 中国标准时间>",
+  "profile": {
+    "start_tier": "S0|S1|S2|S3",
+    "tier_reason": "<判成这档的一句理由,允许用户改>",
+    "current_skills": [],
+    "transferable": [],
+    "education": "",
+    "experience_years": null,
+    "weekly_hours": null,
+    "months_can_commit": null,
+    "learning_self_rating": null,
+    "region": "中国大陆",
+    "language": ["中文"],
+    "target_salary": "",
+    "urgency": "",
+    "notes": ""
+  },
+  "candidate_roles": [
+    {
+      "id": "示例-删掉",
+      "name": "",
+      "ai_impact": "增强|新生|替代",
+      "salary_band": "<▯ 占位的 BOSS 量级 + 单位>",
+      "demand": "<同词岗位数量量级/趋势 + 来源年份>",
+      "gap": [],
+      "learnability_score": null,
+      "learnability_verdict": "高可学|中等|吃力|劝退",
+      "honest_timeline": "",
+      "scam_verdict": "未验证|高危|存疑|可行",
+      "status": "candidate|verifying|chosen|learning|landed|dropped",
+      "found_at": "",
+      "found_at_full": ""
+    }
+  ],
+  "active": {
+    "chosen_id": null,
+    "started_at": null,
+    "learning_plan": null,
+    "progress": {
+      "current_week": 1,
+      "current_day": 1,
+      "current_phase": "",
+      "current_task": "",
+      "last_checkin_at": null,
+      "status": "not_started|in_progress|blocked|ahead|behind|paused",
+      "completed_tasks": [],
+      "blocked_on": [],
+      "next_action": "",
+      "user_notes": ""
+    },
+    "prediction": {
+      "expected_weekly_hours": null,
+      "expected_months_to_apply": null,
+      "expected_portfolio": [],
+      "stop_loss": "",
+      "recorded_at": null,
+      "recorded_at_full": null
+    }
+  },
+  "retro_log": []
+}
